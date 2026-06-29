@@ -1,0 +1,18 @@
+# Konfig-Datei mit Credentials NIE einchecken
+config/config.php
+
+# Logs
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Falls du dein config als Template behalten willst:
+# Dupliziere config/config.php zu config/config.example.php
+# und trage dort Platzhalter wie 'DEINE-CLIENT-ID' ein.
